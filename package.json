@@ -1,0 +1,16 @@
+{
+  "name": "dynamic-bigint-repro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@dynamic-labs/sdk-react-core": "^4.77.0",
+    "@dynamic-labs/solana": "^4.77.0"
+  }
+}

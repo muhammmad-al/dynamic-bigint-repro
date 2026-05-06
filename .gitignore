@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+.DS_Store
